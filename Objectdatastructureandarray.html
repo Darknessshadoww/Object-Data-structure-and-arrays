@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h1>Accessing Object Data Structure and Arrays</h1>
+        <script>
+            var student = {
+                name: "Tinu",
+                age: 14,
+                class: "8th",
+                hobbies: ["reading", "swimming", "coding"],
+                fav_sport: "football",
+                fav_color: "blue"
+            };
+            var color = ["black", "white", "blue", "red"];
+                        
+            document.write("Student Name is : " + student.name + "<br/>");
+            document.write("Student favorite color is : " + student.fav_color + "<br/>");
+            document.write("<br/>Before popping the colors are: " + color.join("^"));
+                document.write("My favorite color is :" + color[2]);
+
+            color.pop();
+            document.write("<br/>After popping the colors are: " + color.join("*"));
+
+        </script> 
+    </body>
+</html>
